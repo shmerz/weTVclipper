@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebTV Clipper</title>
+  <meta name="description" content="Download a clip of a UN Web TV video in your browser, with audio in sync.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>WebTV Clipper</h1>
+    <p class="lead">On <b>webtv.un.org</b>, choose where your clip starts and ends, copy its link, and paste it here.</p>
+
+    <form id="form">
+      <input id="link" type="url" required placeholder="https://webtv.un.org/en/asset/…?kalturaSeekFrom=…&amp;kalturaClipTo=…" autocomplete="off">
+      <button type="submit">Load</button>
+    </form>
+    <p id="error" class="error" hidden></p>
+
+    <section id="clip" hidden>
+      <h2 id="title"></h2>
+      <video id="preview" controls playsinline></video>
+      <p class="range">Clip: <b id="from"></b> → <b id="to"></b> <span id="length"></span></p>
+
+      <div class="download">
+        <label for="quality">Quality</label>
+        <select id="quality"></select>
+        <button id="get" type="button">Download</button>
+      </div>
+      <div id="progress" hidden>
+        <progress id="bar" max="1" value="0"></progress>
+        <p id="status"></p>
+      </div>
+    </section>
+
+    <footer>
+      Everything runs in your browser: the video goes straight from the UN Web TV servers to your computer.
+      Not affiliated with the United Nations. · <a href="https://github.com/shmerz/weTVclipper">Source code</a>
+    </footer>
+  </main>
+  <script src="vendor/hls.min.js"></script>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

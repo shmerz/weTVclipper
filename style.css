@@ -1,0 +1,22 @@
+:root { color-scheme: light dark; --accent: #0a66c2; --muted: #6b7280; --line: #d1d5db; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: Canvas; color: CanvasText; }
+main { max-width: 760px; margin: 0 auto; padding: 48px 20px; }
+h1 { margin: 0 0 6px; font-size: 28px; }
+h2 { font-size: 18px; margin: 28px 0 12px; }
+.lead { margin: 0 0 22px; color: var(--muted); }
+form { display: flex; gap: 8px; }
+input, select { font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: Field; color: FieldText; }
+input { flex: 1; min-width: 0; }
+button { font: inherit; font-weight: 600; padding: 10px 18px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; cursor: pointer; }
+button:disabled { opacity: .5; cursor: default; }
+video { width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 10px; }
+.range { color: var(--muted); margin: 8px 0 18px; }
+.range b { color: CanvasText; font-variant-numeric: tabular-nums; }
+.download { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.download label { font-weight: 600; }
+progress { width: 100%; height: 10px; margin-top: 18px; accent-color: var(--accent); }
+#status { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+.error { color: #c0392b; }
+footer { margin-top: 56px; font-size: 13px; color: var(--muted); }
+footer a { color: inherit; }
